@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Breadcrumbs from "../components/Breadcrumbs";
-import CookieSettingsButton from "../components/CookieSettingsButton";
 import { business } from "../lib/business";
 import { sharedOpenGraph } from "../lib/metadata";
 
 // Uppdatera när policyns innehåll ändras (och samma datum i sitemap.ts).
-const UPDATED = "2026-10-25";
+const UPDATED = "2026-11-29";
 
 export const metadata: Metadata = {
   // Layoutens title-template lägger till " | Webbdev Studio".
@@ -81,29 +80,21 @@ export default function IntegritetspolicyPage() {
               skickas. Dessa mäthändelser innehåller inte namn, e-post, fritext
               eller innehållet i delade designlänkar.
             </p>
-          </Section>
-
-          <Section title="3. Annonsmätning och cookies">
-            <p>Om du godkänner annonsmätning laddar vi Google Ads för att mäta om annonser leder till kontaktförfrågningar. Google kan då använda cookies och behandla teknisk information om ditt besök och annonsklick. Vi skickar inte namn, e-postadress eller meddelanden från formuläret till Google.</p>
-            <p>
-              Google-taggen laddas först efter ditt samtycke. Ditt val sparas lokalt i webbläsaren tills du ändrar det eller rensar webbplatsens data. Du kan när som helst ändra eller återkalla samtycket via{" "}
-              <CookieSettingsButton className="text-accent-light underline underline-offset-2">Cookieinställningar</CookieSettingsButton>
-              , som också finns längst ned på varje sida. Återkallelse stoppar nya konverteringshändelser men tar inte bort uppgifter som redan skickats.
+            <p className="mt-3">
+              Webbplatsen använder inga cookies för annonsering eller spårning.
             </p>
-            <p>Läs mer om Googles behandling i <a className="underline underline-offset-2" href="https://policies.google.com/privacy">Googles integritetspolicy</a>.</p>
           </Section>
 
-          <Section title="4. Varför vi behandlar uppgifterna">
+          <Section title="3. Varför vi behandlar uppgifterna">
             <p>
               Kontaktuppgifter och meddelanden används för att besvara din
               förfrågan och för eventuell efterföljande kontakt om ett uppdrag.
               Den rättsliga grunden är vårt berättigade intresse av att kunna
               svara dig samt, vid ett uppdrag, fullgörande av avtal.
-              Annonsmätning sker endast med ditt samtycke.
             </p>
           </Section>
 
-          <Section title="5. Hur länge vi sparar uppgifterna">
+          <Section title="4. Hur länge vi sparar uppgifterna">
             <p>
               Vi sparar din förfrågan så länge det är nödvändigt för att hantera
               dialogen och eventuellt uppdrag. Leder kontakten inte till något
@@ -111,7 +102,7 @@ export default function IntegritetspolicyPage() {
             </p>
           </Section>
 
-          <Section title="6. Vem som får ta del av uppgifterna">
+          <Section title="5. Vem som får ta del av uppgifterna">
             <p>
               För drift och funktioner används Vercel för hosting och statistik,
               Resend för att skicka e-post samt Anthropic för att generera svar
@@ -126,7 +117,7 @@ export default function IntegritetspolicyPage() {
             </p>
           </Section>
 
-          <Section title="7. Dina rättigheter">
+          <Section title="6. Dina rättigheter">
             <p>Enligt GDPR har du rätt att:</p>
             <ul className="mt-3 space-y-2">
               <Li>Begära ett utdrag över de uppgifter vi har om dig</Li>
@@ -135,7 +126,6 @@ export default function IntegritetspolicyPage() {
               <Li>Begära att behandlingen begränsas</Li>
               <Li>Invända mot behandlingen</Li>
               <Li>Få ut uppgifter du lämnat i ett maskinläsbart format (dataportabilitet)</Li>
-              <Li>När som helst återkalla ett samtycke, till exempel till annonsmätning</Li>
             </ul>
             <p className="mt-3">
               Kontakta oss på{" "}

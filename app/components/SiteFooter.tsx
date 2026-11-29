@@ -5,7 +5,6 @@ import BrandMark from './BrandMark';
 import { localizedHref } from '../i18n/routes';
 import { useLang } from '../i18n/LanguageProvider';
 import { business } from '../lib/business';
-import { openCookieSettings } from '../lib/googleAds';
 import { orter } from '../webbutveckling/orter';
 
 export default function SiteFooter() {
@@ -86,9 +85,6 @@ export default function SiteFooter() {
               <Link href="/integritetspolicy" className="transition-colors hover:text-foreground">
                 {t.footer.integritetspolicy}
               </Link>
-              <button type="button" onClick={openCookieSettings} className="transition-colors hover:text-foreground">
-                {lang === 'sv' ? 'Cookieinställningar' : 'Cookie settings'}
-              </button>
             </div>
           </div>
         </div>

@@ -1,39 +1,42 @@
 @import "tailwindcss";
 
 :root {
-  /* "Hamn": granitgrå dimma och djupt hamnvatten.
-     Knappar är mörkt hamnblå (--accent). --signal är en ljus havsblå
-     detalj i den mörka processektionen — aldrig text på ljus botten.
-     Textaccenten är havsblå (--accent-2). */
-  color-scheme: light;
-  --background: #ebeee9;
-  --foreground: #12292f;
-  --surface: #f6f7f4;
-  --surface-raised: #dce2dc;
-  --surface-1: #e1e6e0;
-  --surface-2: #d8dfd8;
-  --surface-3: #cdd6cf;
-  --border-soft: #12292f1c;
-  --border-strong: #12292f36;
-  --text-muted: #526568;
-  --accent: #12292f;
-  --accent-hover: #1d4048;
-  --accent-2: #1d5a5d;
-  --on-accent: #f6f7f4;
-  --signal: #7fc8c0;
-  --elevation-card: 0 6px 20px #12292f12;
-  --elevation-panel: 0 14px 40px #12292f24;
-  --hero-text: #3e5358;
-  --quote-text: #1f363c;
-  /* Den mörka hamnsektionen (processen). */
-  --harbour: #11303a;
-  --harbour-raised: #173e48;
-  --harbour-text: #edf1ec;
-  --harbour-muted: #a3b6b4;
-  --brand-square: #5b8d88;
-  --color-emerald-200: #176b48;
-  --color-red-200: #a52435;
-  --color-red-300: #b52539;
+  /* Blått tema: mörk marinblå botten med klarblå accent, samma uttryck
+     som delningsbilden (app/opengraph-image.jpg). Mörkt är standard;
+     det ljusa läget ligger i :root[data-theme="light"] längre ned.
+     Knappar är klarblå (--accent) med vit text. Textaccenten (--accent-2)
+     är en ljusare blå som klarar kontrastkraven mot den mörka botten.
+     --signal är den ljusblå detaljen i de mörka sektionerna. */
+  color-scheme: dark;
+  --background: #0a1120;
+  --foreground: #eef2fa;
+  --surface: #111b2e;
+  --surface-raised: #1a2740;
+  --surface-1: #0f1828;
+  --surface-2: #142036;
+  --surface-3: #1b2a45;
+  --border-soft: #eef2fa1a;
+  --border-strong: #eef2fa30;
+  --text-muted: #9aa8c0;
+  --accent: #1f5eff;
+  --accent-hover: #174fe0;
+  --accent-2: #6ea0ff;
+  --on-accent: #ffffff;
+  --signal: #6ea0ff;
+  --elevation-card: 0 6px 20px #02060f66;
+  --elevation-panel: 0 14px 40px #02060fa3;
+  --hero-text: #b4c0d6;
+  --quote-text: #d6deec;
+  /* De mörka sektionerna (processen, kontakten och footern). */
+  --harbour: #0d1a33;
+  --harbour-raised: #15264a;
+  --harbour-text: #eef2fa;
+  --harbour-muted: #a3b1ca;
+  --brand-square: #2f6bff;
+  --device-frame: #1c2638;
+  --color-emerald-200: #a7f3d0;
+  --color-red-200: #fecaca;
+  --color-red-300: #fca5a5;
 }
 
 /* Editorial homepage: steady typography, real work and a clear next step. */
@@ -59,7 +62,7 @@
 .hero-rating > span { padding-left: 6px; color: var(--accent-2); font-size: .75rem; letter-spacing: .1em; }
 .hero-project { display: block; min-width: 0; max-width: 680px; width: 100%; margin-inline: auto; }
 .hero-project-visual { position: relative; padding-bottom: 8px; }
-.hero-project-phone { position: absolute; right: 16px; bottom: 0; width: 27%; max-width: 170px; overflow: hidden; border: 5px solid #12292f; border-radius: 18px; background: #12292f; box-shadow: var(--elevation-card); }
+.hero-project-phone { position: absolute; right: 16px; bottom: 0; width: 27%; max-width: 170px; overflow: hidden; border: 5px solid var(--device-frame); border-radius: 18px; background: var(--device-frame); box-shadow: var(--elevation-card); }
 .hero-project-phone img { width: 100%; height: auto; }
 .hero-project-heading { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 14px; color: var(--text-muted); font-size: .75rem; }
 .hero-project-screen { overflow: hidden; border: 1px solid var(--border-strong); border-radius: 12px; background: var(--surface); box-shadow: var(--elevation-card); }
@@ -84,7 +87,7 @@
 .hero-compare-before img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .hero-compare-divider { position: absolute; inset-block: 0; left: calc(var(--pos) * 1%); width: 2px; translate: -1px 0; background: #fff; box-shadow: 0 0 12px rgb(0 0 0 / .35); opacity: 0; transition: opacity .4s; pointer-events: none; }
 .hero-compare-divider span { position: absolute; top: 50%; left: 50%; display: grid; place-items: center; width: 40px; height: 40px; translate: -50% -50%; border: 2px solid #fff; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: .9375rem; box-shadow: 0 6px 20px rgb(0 0 0 / .3); transition: scale .25s cubic-bezier(.16,1,.3,1); }
-.hero-compare-label { position: absolute; top: 12px; padding: 4px 10px; border-radius: 999px; background: rgb(18 41 47 / .78); color: #fff; font-size: .6875rem; letter-spacing: .06em; opacity: 0; transition: opacity .4s .2s; pointer-events: none; backdrop-filter: blur(4px); }
+.hero-compare-label { position: absolute; top: 12px; padding: 4px 10px; border-radius: 999px; background: rgb(10 17 32 / .78); color: #fff; font-size: .6875rem; letter-spacing: .06em; opacity: 0; transition: opacity .4s .2s; pointer-events: none; backdrop-filter: blur(4px); }
 /* Etiketterna följer avdelaren, så de inte hamnar under mobilmockupen. */
 .hero-compare-label-before { right: calc((100 - var(--pos)) * 1% + 12px); }
 .hero-compare-label-after { left: calc(var(--pos) * 1% + 12px); }
@@ -164,7 +167,7 @@
 .portfolio-page :where(.grid > *) { min-width: 0; }
 .portfolio-page :where(p, h2, h3) { overflow-wrap: anywhere; }
 .case-image-dialog { width: min(1440px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); margin: auto; padding: 0; border: 1px solid var(--border-strong); border-radius: 16px; background: var(--surface); color: var(--foreground); }
-.case-image-dialog::backdrop { background: #0c1d22cc; }
+.case-image-dialog::backdrop { background: #050a14cc; }
 .case-image-dialog-content { display: flex; flex-direction: column; max-height: calc(100dvh - 26px); }
 .case-image-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 20px; border-bottom: 1px solid var(--border-soft); }
 .case-image-dialog-scroll { overflow: auto; min-height: 0; overscroll-behavior: contain; }
@@ -203,31 +206,27 @@
   --font-display: var(--font-display);
 }
 
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --background: #0e2026;
-  --elevation-card: 0 6px 20px #050d1033;
-  --elevation-panel: 0 14px 40px #050d1066;
-  --foreground: #e8eee9;
-  --surface: #142b32;
-  --surface-raised: #1c3841;
-  --surface-1: #12272d;
-  --surface-2: #183139;
-  --surface-3: #1f3c45;
-  --border-soft: #e8eee91c;
-  --border-strong: #e8eee933;
-  --text-muted: #9fb2b0;
-  --accent: #e8eee9;
-  --accent-hover: #ffffff;
-  --accent-2: #8fd0c8;
-  --on-accent: #0e2026;
-  --hero-text: #b9c8c5;
-  --quote-text: #d5dfdb;
-  --harbour: #163a45;
-  --harbour-raised: #1c4552;
-  --color-emerald-200: #a7f3d0;
-  --color-red-200: #fecaca;
-  --color-red-300: #fca5a5;
+/* Ljust läge: samma blå accent på en sval, ljusblågrå botten. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --background: #f3f6fb;
+  --foreground: #0d1a30;
+  --surface: #ffffff;
+  --surface-raised: #e3e9f3;
+  --surface-1: #eaeff7;
+  --surface-2: #e0e7f2;
+  --surface-3: #d3ddec;
+  --border-soft: #0d1a301a;
+  --border-strong: #0d1a3033;
+  --text-muted: #4f5d75;
+  --accent-2: #1d4fd8;
+  --elevation-card: 0 6px 20px #0d1a3012;
+  --elevation-panel: 0 14px 40px #0d1a3024;
+  --hero-text: #3c4a62;
+  --quote-text: #1a2840;
+  --color-emerald-200: #176b48;
+  --color-red-200: #a52435;
+  --color-red-300: #b52539;
 }
 .theme-control { position: relative; color: var(--foreground); }
 .theme-trigger { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid var(--border-strong); border-radius: 50%; background: var(--surface-1); cursor: pointer; }
@@ -247,14 +246,14 @@
 .quality-checklist li { display: flex; gap: 10px; font-size: .875rem; line-height: 1.6; color: var(--text-muted); }
 .quality-checklist li::before { content: '✓'; color: var(--accent-2); }
 .contact-person { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 30px; text-align: left; }
-.contact-person img { border-radius: 50%; width: 56px; height: 56px; object-fit: cover; }
+.contact-person img { flex-shrink: 0; border-radius: 50%; width: 73px; height: 73px; object-fit: cover; }
 .contact-person strong { display: block; font-weight: 500; font-size: .9375rem; }
 .contact-person p { margin-top: 4px; font-size: .8125rem; color: var(--text-muted); }
 .contact-next { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-soft); font-size: .875rem; line-height: 1.7; color: var(--text-muted); }
 .package-select { appearance: auto; background: var(--surface); color: var(--foreground); }
 .mobile-projects { margin-block: 48px; }
 .mobile-project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-.mobile-project-frame { display: block; max-width: 260px; margin-inline: auto; overflow: hidden; border: 6px solid #39302a; border-radius: 28px; background: #39302a; box-shadow: var(--elevation-card); }
+.mobile-project-frame { display: block; max-width: 260px; margin-inline: auto; overflow: hidden; border: 6px solid var(--device-frame); border-radius: 28px; background: var(--device-frame); box-shadow: var(--elevation-card); }
 .mobile-project-frame img { width: 100%; height: auto; }
 .mobile-projects figcaption { max-width: 280px; margin: 20px auto 0; font-size: .875rem; line-height: 1.6; }
 .mobile-projects figcaption p { margin-top: 6px; font-size: .8125rem; color: var(--text-muted); }
@@ -462,24 +461,20 @@ body {
   }
 }
 
-/* ── Hamnsektioner: processen, kontakten och footern ──────── */
-/* Sidans mörka ytor. Processen bryter rytmen mitt på sidan; kontakten och
-   footern stänger den. Tokens skrivs om lokalt så att Tailwind-klasserna
-   inuti (text-foreground, bg-accent, text-accent-light …) automatiskt får
-   rätt färger — även knappar och formulärfält. */
+/* ── Mörka sektioner: processen, kontakten och footern ──────── */
+/* Processen bryter rytmen mitt på sidan; kontakten och footern stänger
+   den. Tokens skrivs om lokalt så att Tailwind-klasserna inuti
+   (text-foreground, text-accent-light …) automatiskt får rätt färger,
+   även formulärfält. Knapparna behåller den klarblå accenten. */
 #process, #kontakt, .site-footer {
   --background: var(--harbour);
   --foreground: var(--harbour-text);
   --text-muted: var(--harbour-muted);
-  --accent: var(--harbour-text);
-  --accent-hover: #ffffff;
-  --on-accent: var(--harbour);
   --accent-2: var(--signal);
-  --brand-square: var(--signal);
   --surface: var(--harbour-raised);
   --surface-1: var(--harbour-raised);
-  --border-soft: #edf1ec22;
-  --border-strong: #edf1ec38;
+  --border-soft: #eef2fa22;
+  --border-strong: #eef2fa38;
   --color-emerald-200: #a7f3d0;
   --color-red-200: #fecaca;
   --color-red-300: #fca5a5;
@@ -488,9 +483,9 @@ body {
   border-top: 0;
 }
 /* Kontakt och footer hänger ihop som ett mörkt avslut. */
-.site-footer { border-top: 1px solid #edf1ec1a; }
+.site-footer { border-top: 1px solid #eef2fa1a; }
 #kontakt :where(input, textarea, select) { background: var(--harbour) !important; color: var(--foreground); }
-#process .quality-checklist { background: var(--harbour-raised); border-color: #edf1ec1f; }
+#process .quality-checklist { background: var(--harbour-raised); border-color: #eef2fa1f; }
 
 /* Linje som fylls i när man scrollar genom stegen. Utan stöd för
    scrollstyrda animationer (eller med reducerad rörelse) visas den fylld. */
@@ -559,4 +554,3 @@ body {
 /* ── Logotyp: märke + ordbild ───────────────────────────── */
 .brand-lockup { display: inline-flex; align-items: center; gap: .55em; }
 .brand-mark { width: 1.75em; height: auto; flex-shrink: 0; }
-:root[data-theme="dark"] { --brand-square: var(--signal); }

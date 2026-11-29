@@ -1,7 +1,6 @@
 'use client';
 
 import { trackConversion } from '../lib/analytics';
-import { trackGoogleAdsContact } from '../lib/googleAds';
 
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
@@ -199,8 +198,6 @@ export default function Chatbot() {
         }),
       });
       if (!res.ok) throw new Error('lead failed');
-      const result = await res.json().catch(() => null);
-      if (typeof result?.conversionId === 'string') trackGoogleAdsContact(result.conversionId);
       trackConversion('chat_lead_submitted');
       setLeadSent(true);
       setShowLead(false);

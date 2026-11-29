@@ -120,7 +120,7 @@ export async function POST(req: Request) {
   }
 
   console.log('Lead email sent:', data?.id);
-  // conversionId ges bara för riktiga leads (inte honeypot) — klienten
-  // använder det som transaction_id i Google Ads.
+  // conversionId ges bara för riktiga leads (inte honeypot), så att klienten
+  // kan skilja en äkta förfrågan från ett fångat spamförsök.
   return NextResponse.json({ ok: true, conversionId: crypto.randomUUID() });
 }

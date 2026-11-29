@@ -18,7 +18,7 @@ const updated = {
   webbutveckling: "2026-10-25",
   orter: "2026-10-25",
   cases: "2026-10-25",
-  integritetspolicy: "2026-10-25",
+  integritetspolicy: "2026-11-29",
 } as const;
 
 type Entry = MetadataRoute.Sitemap[number];

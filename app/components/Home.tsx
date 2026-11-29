@@ -221,10 +221,10 @@ export default function Home({ lang }: { lang: Lang }) {
               <Image
                 src="/pp3.webp"
                 alt="Theo Håkansson"
-                width={100}
-                height={100}
-                sizes="(max-width: 639px) 50px, 100px"
-                className="aspect-square h-auto w-[50px] shrink-0 rounded-[12px] border border-foreground/10 object-cover [filter:saturate(0.9)_contrast(1.02)] sm:w-[100px] sm:rounded-[20px]"
+                width={130}
+                height={130}
+                sizes="(max-width: 639px) 65px, 130px"
+                className="aspect-square h-auto w-[65px] shrink-0 rounded-[16px] border border-foreground/10 object-cover [filter:saturate(0.9)_contrast(1.02)] sm:w-[130px] sm:rounded-[26px]"
               />
               <p className="flex flex-col gap-1">
                 <span className="font-display text-[17px] font-semibold text-foreground">Theo Håkansson</span>
@@ -314,7 +314,7 @@ export default function Home({ lang }: { lang: Lang }) {
               {t.kontakt2.ingress}
             </p>
           </Reveal>
-          <div className="contact-person"><Image src="/pp3.webp" alt="Theo Håkansson" width={56} height={56} sizes="56px" /><div><strong>{lang === 'sv' ? 'Din förfrågan går direkt till Theo.' : 'Your enquiry goes directly to Theo.'}</strong><p>{lang === 'sv' ? 'Grundare, designer och utvecklare' : 'Founder, designer and developer'}</p></div></div>
+          <div className="contact-person"><Image src="/pp3.webp" alt="Theo Håkansson" width={73} height={73} sizes="73px" /><div><strong>{lang === 'sv' ? 'Din förfrågan går direkt till Theo.' : 'Your enquiry goes directly to Theo.'}</strong><p>{lang === 'sv' ? 'Grundare, designer och utvecklare' : 'Founder, designer and developer'}</p></div></div>
           <p className="contact-next">{lang === 'sv' ? 'I vårt första samtal går vi igenom ditt företag, vad webbplatsen ska hjälpa dig med och vilken omfattning som passar. Du behöver inte ha en färdig kravlista.' : 'In our first conversation, we discuss your business, what your website should help you achieve and the right scope. You don’t need a finished brief.'}</p>
           </div>
           <div className="contact-form-panel">

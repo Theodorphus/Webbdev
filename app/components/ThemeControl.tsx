@@ -9,7 +9,7 @@ export function ThemeSync() {
     const media = window.matchMedia('(prefers-color-scheme: dark)');
     const updateSystem = () => { if (themeSnapshot() === 'system') applyTheme('system'); };
     const updateStorage = (event: StorageEvent) => {
-      if (event.key === themeStorageKey || event.key === null) applyTheme(isTheme(event.newValue) ? event.newValue : 'light');
+      if (event.key === themeStorageKey || event.key === null) applyTheme(isTheme(event.newValue) ? event.newValue : 'dark');
     };
     applyTheme(themeSnapshot());
     media.addEventListener('change', updateSystem);
@@ -27,7 +27,7 @@ function ThemeIcon({ theme }: { theme: ThemePreference }) {
 
 export default function ThemeControl({ compact = false }: { compact?: boolean }) {
   const { lang } = useLang();
-  const preference = useSyncExternalStore(subscribeTheme, themeSnapshot, () => 'light' as const);
+  const preference = useSyncExternalStore(subscribeTheme, themeSnapshot, () => 'dark' as const);
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);

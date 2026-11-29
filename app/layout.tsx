@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Familjen_Grotesk } from "next/font/google";
 import SiteAnalytics from "./components/SiteAnalytics";
-import GoogleAds from "./components/GoogleAds";
 import SiteShell from "./components/SiteShell";
 import DeferredWidgets from "./components/DeferredWidgets";
 import "./globals.css";
@@ -68,7 +67,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#ebeee9",
+  themeColor: "#0a1120",
 };
 
 export default function RootLayout({
@@ -92,7 +91,6 @@ export default function RootLayout({
         </SiteShell>
         <div className="noise-overlay" aria-hidden="true" />
         <SiteAnalytics />
-        <GoogleAds />
       </body>
     </html>
   );

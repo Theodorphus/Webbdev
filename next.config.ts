@@ -1,10 +1,10 @@
 import type { NextConfig } from "next";
 
-// Säkerhetsheaders för alla routes. CSP:n begränsar medvetet inte script-src:
-// Google Ads laddar skript och pixlar från många Google-domäner (google.se,
-// doubleclick m.fl.) och en för snäv lista skulle tyst bryta konverterings-
-// mätningen. Direktiven nedan stoppar i stället inramning (clickjacking),
-// plugins, <base>-kapning och formulär som postar till främmande domäner.
+// Säkerhetsheaders för alla routes. CSP:n begränsar inte script-src: sajten
+// använder inline-skript (temaväljaren och Next:s egna) som annars skulle
+// kräva nonce på varje sida. Direktiven nedan stoppar i stället inramning
+// (clickjacking), plugins, <base>-kapning och formulär som postar till
+// främmande domäner.
 const contentSecurityPolicy = [
   "frame-ancestors 'self'",
   "object-src 'none'",
