@@ -115,6 +115,7 @@ export const dictionary = {
         { namn: 'Veronika Wildkull', text: 'Jag blev otroligt nöjd med min nya hemsida! Snabb leverans och förstående för vad man vill ha. Återkopplar väldigt snabbt vid frågor.' },
         { namn: 'Martin Bucko', text: 'Otroligt bra service och resultatet blev en ny hemsida över förväntan! Kan varmt rekommendera denna tjänst.' },
         { namn: 'Michael Håkansson', text: 'Jag fick hjälp med att designa en sida relaterad till mitt spelföretag. Mycket trevlig och noggrann utförd tjänst. Tack Webbdev!' },
+        { namn: 'Adam Kindstrand', text: 'Superbra samarbete, från första mötet till sista. Lyssnade in på vad som behövdes, kom med egna förslag, och levererade!' },
       ],
     },
     priser2: {
@@ -165,7 +166,7 @@ export const dictionary = {
     },
     heroTrust: {
       betyg: '5,0',
-      text: '5 recensioner på Google',
+      text: '6 recensioner på Google',
     },
     problem: {
       etikett: 'Varför byta?',
@@ -215,7 +216,7 @@ export const dictionary = {
     recensioner: {
       etikett: 'Recensioner',
       rubrik: 'Vad kunder säger',
-      betygText: '5,0 av 5 baserat på 5 recensioner på Google',
+      betygText: '5,0 av 5 baserat på 6 recensioner på Google',
       lankText: 'Läs alla recensioner på Google',
       lista: [
         {
@@ -455,6 +456,7 @@ export const dictionary = {
         { namn: 'Veronika Wildkull', text: 'I was incredibly happy with my new website! Fast delivery and a real understanding of what I wanted. Gets back to you very quickly with any questions.' },
         { namn: 'Martin Bucko', text: 'Incredibly good service and the result was a new website beyond expectations! Can warmly recommend this service.' },
         { namn: 'Michael Håkansson', text: 'I got help designing a site for my gaming company. Very pleasant and meticulously done work. Thank you Webbdev!' },
+        { namn: 'Adam Kindstrand', text: 'Excellent collaboration, from the first meeting to the last. Listened to what was needed, came up with suggestions, and delivered!' },
       ],
     },
     priser2: {
@@ -505,7 +507,7 @@ export const dictionary = {
     },
     heroTrust: {
       betyg: '5.0',
-      text: '5 reviews on Google',
+      text: '6 reviews on Google',
     },
     problem: {
       etikett: 'Why switch?',
@@ -555,7 +557,7 @@ export const dictionary = {
     recensioner: {
       etikett: 'Reviews',
       rubrik: 'What clients say',
-      betygText: '5.0 out of 5 based on 5 reviews on Google',
+      betygText: '5.0 out of 5 based on 6 reviews on Google',
       lankText: 'Read all reviews on Google',
       lista: [
         {

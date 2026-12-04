@@ -42,7 +42,7 @@ export function getHomeSchema(lang: Lang, faqItems: FaqItem[]) {
       aggregateRating: {
         '@type': 'AggregateRating',
         ratingValue: '5.0',
-        reviewCount: '5',
+        reviewCount: '6',
         bestRating: '5',
         worstRating: '1',
       },
